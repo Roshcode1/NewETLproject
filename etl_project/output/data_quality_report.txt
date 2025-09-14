@@ -1,0 +1,33 @@
+Data Quality Report
+====================
+
+Report generated on: 2025-09-14 17:03:50
+
+1. Shape of the dataset:
+Rows: 20, Columns: 6
+
+2. Null values per column:
+OrderID     0
+Product     1
+Category    0
+Amount      1
+Date        0
+Country     0
+dtype: int64
+
+3. Duplicate rows:
+Number of duplicate rows: 0
+
+4. Column statistics:
+         OrderID Product     Category       Amount        Date Country
+count   20.00000      19           20    19.000000          20      20
+unique       NaN      12            5          NaN          10       5
+top          NaN  iPhone  Electronics          NaN  2025-09-01     USA
+freq         NaN       2            6          NaN           2       8
+mean    10.50000     NaN          NaN   671.210526         NaN     NaN
+std      5.91608     NaN          NaN   691.130602         NaN     NaN
+min      1.00000     NaN          NaN     1.000000         NaN     NaN
+25%      5.75000     NaN          NaN    40.000000         NaN     NaN
+50%     10.50000     NaN          NaN   420.000000         NaN     NaN
+75%     15.25000     NaN          NaN  1225.000000         NaN     NaN
+max     20.00000     NaN          NaN  2000.000000         NaN     NaN

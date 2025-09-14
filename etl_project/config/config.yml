@@ -1,0 +1,23 @@
+db:
+  type: mysql
+  host: localhost
+  port: 3306
+  user: user
+  password: password
+  database: etl_db
+
+email:
+  smtp_server: smtp.example.com
+  smtp_port: 587
+  sender_email: sender@example.com
+  receiver_email: receiver@example.com
+  password: email_password
+
+paths:
+  input_csv: data/sample_data.csv
+  output_csv: output/clean_data.csv
+  archive: data/archive/
+  log_file: etl.log
+
+reports:
+  data_quality_report: output/data_quality_report.txt
